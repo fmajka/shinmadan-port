@@ -1190,7 +1190,7 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
       }
 
       this.g.setFont(Font.getFont(1879048448));
-      this.drawBold("少女祈祷中･･･", 100, 220, Graphics.getColorOfRGB(this.cyc % 72 * 1, this.cyc % 72 * 3, this.cyc % 72 * 1), Graphics.getColorOfRGB(55, 55, 255));
+      this.drawBold(tohokaiwa.LOADING, 100, 220, Graphics.getColorOfRGB(this.cyc % 72 * 1, this.cyc % 72 * 3, this.cyc % 72 * 1), Graphics.getColorOfRGB(55, 55, 255));
 
       try {
          Thread.sleep(10L);
@@ -2420,8 +2420,8 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
             }
 
             if (this.stagetime == 1 || this.stagetime == 141) {
-               this.setSoftLabel(0, "戻る");
-               this.setSoftLabel(1, "ｻｲﾄ");
+               this.setSoftLabel(0, tohokaiwa.SOFTLABEL_BACK);
+               this.setSoftLabel(1, tohokaiwa.SOFTLABEL_SITE);
             }
 
             if (this.stagetime < 80) {
@@ -2550,14 +2550,14 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
 
                if (this.keyEvent == 20) {
                   if (this.stagepractice == 0) {
-                     this.setSoftLabel(0, "休憩");
-                     this.setSoftLabel(1, "休憩");
+                     this.setSoftLabel(0, tohokaiwa.SOFTLABEL_BREAK);
+                     this.setSoftLabel(1, tohokaiwa.SOFTLABEL_BREAK);
                      effectIn(0.0F, 0.0F, 1, 0, 0, 0);
                   } else if (this.stagepractice == 1) {
                      this.titlemode = 3;
                   } else if (this.stagepractice == 2) {
-                     this.setSoftLabel(0, "休憩");
-                     this.setSoftLabel(1, "休憩");
+                     this.setSoftLabel(0, tohokaiwa.SOFTLABEL_BREAK);
+                     this.setSoftLabel(1, tohokaiwa.SOFTLABEL_BREAK);
                      effectIn(0.0F, 0.0F, 1, 1, 0, 0);
                   } else if (this.stagepractice == 3) {
                      this.titleflag = 0;
@@ -2585,8 +2585,8 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
 
                if (this.keyEvent == 20) {
                   if (this.stagelevel == 0 && this.stageopen[this.stagemen] == 1) {
-                     this.setSoftLabel(0, "休憩");
-                     this.setSoftLabel(1, "休憩");
+                     this.setSoftLabel(0, tohokaiwa.SOFTLABEL_BREAK);
+                     this.setSoftLabel(1, tohokaiwa.SOFTLABEL_BREAK);
                      this.gamemode = 1;
                      this.cyc = peoplebomkind;
                      int var161 = this.stagemen;
@@ -2597,8 +2597,8 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
                      this.peoplepower = 400;
                      this.stagepractice = 1;
                   } else if (this.stagelevel == 1 && this.stageopenH[this.stagemen] == 1) {
-                     this.setSoftLabel(0, "休憩");
-                     this.setSoftLabel(1, "休憩");
+                     this.setSoftLabel(0, tohokaiwa.SOFTLABEL_BREAK);
+                     this.setSoftLabel(1, tohokaiwa.SOFTLABEL_BREAK);
                      this.gamemode = 1;
                      this.cyc = peoplebomkind;
                      int var160 = this.stagemen;
@@ -2856,8 +2856,8 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
 
                if (this.keyEvent == 20) {
                   if (this.titleflag != 2) {
-                     this.setSoftLabel(0, "休憩");
-                     this.setSoftLabel(1, "休憩");
+                     this.setSoftLabel(0, tohokaiwa.SOFTLABEL_BREAK);
+                     this.setSoftLabel(1, tohokaiwa.SOFTLABEL_BREAK);
                      this.gamemode = 1;
                      this.cyc = peoplebomkind;
                      int var164 = this.titleflag;
@@ -5163,7 +5163,7 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
             }
 
             this.g.setFont(Font.getFont(1879048448));
-            this.drawBold("難易度選択", 20, 20, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+            this.drawBold(tohokaiwa.SELECT_DIFFICULTY, 20, 20, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
          } else if (this.titlemode == 2) {
             this.titleimg[5].setAlpha(255);
             this.g.drawImage(this.titleimg[5], 0, 0);
@@ -5173,7 +5173,7 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
             }
 
             this.g.setFont(Font.getFont(1879048448));
-            this.drawBold("キャラ選択", 20, 20, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+            this.drawBold(tohokaiwa.SELECT_CHARACTER, 20, 20, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
             if (peoplebomkind == 0 || peoplebomkind == 2) {
                this.standimg[0].setAlpha(255);
                this.g.drawImage(this.standimg[0], -90, 80);
@@ -5183,13 +5183,13 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
                byte var12 = 80;
                byte var3 = 20;
                this.g.setFont(Font.getFont(1879049216));
-               this.drawBold("博麗霊夢", var9, var12, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
-               this.drawBold("まだ異変は起こってないけど、", var9, var12 + var3 * 1, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
-               this.drawBold("とりあえず魔界人が", var9, var12 + var3 * 2, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
-               this.drawBold("幻想郷にのさばってるのが", var9, var12 + var3 * 3, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
-               this.drawBold("気に食わない。", var9, var12 + var3 * 4, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
-               this.drawBold("何かが起きる前に", var9, var12 + var3 * 5, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
-               this.drawBold("解決してしまおう！", var9, var12 + var3 * 6, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+               this.drawBold(tohokaiwa.REIMU_HAKUREI, var9, var12, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+               this.drawBold(tohokaiwa.REIMU_HAKUREI_DESC_1, var9, var12 + var3 * 1, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+               this.drawBold(tohokaiwa.REIMU_HAKUREI_DESC_2, var9, var12 + var3 * 2, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+               this.drawBold(tohokaiwa.REIMU_HAKUREI_DESC_3, var9, var12 + var3 * 3, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+               this.drawBold(tohokaiwa.REIMU_HAKUREI_DESC_4, var9, var12 + var3 * 4, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+               this.drawBold(tohokaiwa.REIMU_HAKUREI_DESC_5, var9, var12 + var3 * 5, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+               this.drawBold(tohokaiwa.REIMU_HAKUREI_DESC_6, var9, var12 + var3 * 6, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
             }
 
             if (peoplebomkind == 1 || peoplebomkind == 3) {
@@ -5201,13 +5201,13 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
                byte var13 = 80;
                byte var14 = 20;
                this.g.setFont(Font.getFont(1879049216));
-               this.drawBold("霧雨魔理沙", var10, var13, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
-               this.drawBold("魔界には", var10, var13 + var14 * 1, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
-               this.drawBold("スペシャルな魔法が", var10, var13 + var14 * 2, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
-               this.drawBold("あるらしい。", var10, var13 + var14 * 3, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
-               this.drawBold("究極の魔法を手にするため、", var10, var13 + var14 * 4, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
-               this.drawBold("魔界探検に出かけるぜ！", var10, var13 + var14 * 5, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
-               this.drawBold("", var10, var13 + var14 * 6, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+               this.drawBold(tohokaiwa.MARISA_KIRISAME, var10, var13, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+               this.drawBold(tohokaiwa.MARISA_KIRISAME_DESC_1, var10, var13 + var14 * 1, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+               this.drawBold(tohokaiwa.MARISA_KIRISAME_DESC_2, var10, var13 + var14 * 2, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+               this.drawBold(tohokaiwa.MARISA_KIRISAME_DESC_3, var10, var13 + var14 * 3, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+               this.drawBold(tohokaiwa.MARISA_KIRISAME_DESC_4, var10, var13 + var14 * 4, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+               this.drawBold(tohokaiwa.MARISA_KIRISAME_DESC_5, var10, var13 + var14 * 5, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+               this.drawBold(tohokaiwa.MARISA_KIRISAME_DESC_6, var10, var13 + var14 * 6, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
             }
          } else if (this.titlemode == 22) {
             this.titleimg[5].setAlpha(255);
@@ -5218,7 +5218,7 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
             }
 
             this.g.setFont(Font.getFont(1879048448));
-            this.drawBold("装備選択", 20, 20, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+            this.drawBold(tohokaiwa.SELECT_EQUIPMENT, 20, 20, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
             this.g.drawImage(this.titleimg[1], 90, 30, 0, peoplebomkind * 180, 140, 180);
             if (peoplebomkind == 0 || peoplebomkind == 2) {
                this.standimg[0].setAlpha(255);
@@ -5238,7 +5238,7 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
             }
 
             this.g.setFont(Font.getFont(1879048448));
-            this.drawBold("ステージ選択", 20, 20, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
+            this.drawBold(tohokaiwa.SELECT_STAGE, 20, 20, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(255, 255, 255));
             this.drawBold("STAGE 1", 50, 80, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(0, 0, 255));
             this.drawBold("STAGE 2", 50, 100, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(0, 0, 255));
             this.drawBold("STAGE 3", 50, 120, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(0, 0, 255));
@@ -5267,7 +5267,7 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
             }
 
             this.g.setFont(Font.getFont(1879048448));
-            this.drawBold("幻想音楽室〜♪", 20, 20, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(205, 155, 255));
+            this.drawBold(tohokaiwa.MUSIC_ROOM, 20, 20, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(205, 155, 255));
             this.g.setFont(Font.getFont(1879049216));
             this.drawBold(
                "NOW PLAYING " + this.formatNum(this.playmusic, 2), 150, 20, Graphics.getColorOfRGB(55, 55, 55), Graphics.getColorOfRGB(150, 155, 255)
@@ -5845,7 +5845,7 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
                this.g.fillRect(0, 0, 240, 240);
                this.g.setFont(Font.getFont(1879048448));
                this.drawBold(
-                  "少女祈祷中･･･", 120, 220, Graphics.getColorOfRGB(this.cyc % 20 * 3, this.cyc % 20 * 3, this.cyc % 20 * 10), Graphics.getColorOfRGB(55, 55, 255)
+                  tohokaiwa.LOADING, 120, 220, Graphics.getColorOfRGB(this.cyc % 20 * 3, this.cyc % 20 * 3, this.cyc % 20 * 10), Graphics.getColorOfRGB(55, 55, 255)
                );
 
                try {
@@ -7045,7 +7045,7 @@ public class tohoSINMACanvas extends Canvas implements MediaListener {
             this.g.fillRect(0, 0, 240, 240);
             this.g.setFont(Font.getFont(1879048448));
             this.drawBold(
-               "少女祈祷中･･･", 120, 220, Graphics.getColorOfRGB(this.cyc % 20 * 3, this.cyc % 20 * 3, this.cyc % 20 * 10), Graphics.getColorOfRGB(55, 55, 255)
+               tohokaiwa.LOADING, 120, 220, Graphics.getColorOfRGB(this.cyc % 20 * 3, this.cyc % 20 * 3, this.cyc % 20 * 10), Graphics.getColorOfRGB(55, 55, 255)
             );
 
             try {

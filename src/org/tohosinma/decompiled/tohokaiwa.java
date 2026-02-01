@@ -14,4 +14,7 @@ public class tohokaiwa {
    public static void getedkaiwa(int continues, int speechId) {
       conversation.getedkaiwa(continues, speechId);
    }
+
+   // TODO: parse csv file wth translation strings and generate a class from it
+   // private static final String STRING_LOADING = "Girls are now praying..."
 }
